@@ -120,6 +120,10 @@ tmp-id,769,Other units,metres to the two thirds power per second,m^(2/3) s^-1,m(
 tmp-id,772,Other units,logarithm per metre,log (m^-1),log (m-1),,,,,Operational
 tmp-id,773,Other units,logarithm per square metre,log (m^-2),log (m-2),,,,,Operational
 tmp-id,775,Other units,kilograms per metre,kg m^-1,kg/m,,,,,Operational
+tmp-id,769,Other units,metres to the two thirds power per second,m^2/3 s^-1,m2/3 s-1,,,,,Operational
+tmp-id,772,Other units,logarithm per metre,log(m^-1),log(m-1),,,,,Operational
+tmp-id,773,Other units,logarithm per square metre,log(m^-2),log(m-2),,,,,Operational
+tmp-id,775,Other units,kilograms per metre,km m^-1,kg/m,,,,,Operational
 tmp-id,776,Other units,kilograms per square metre per second,kg m^-2 s^-1,kg m-2 s-1,,,,,Operational
 tmp-id,777,Other units,kilograms per cubic metre,kg m^-3,kg m-3,,,,,Operational
 tmp-id,778,Other units,per square kilogram per second,kg^-2 s^-1,kg-2 s-1,,,,,Deprecated
